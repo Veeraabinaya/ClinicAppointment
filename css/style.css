@@ -1,0 +1,64 @@
+body{
+
+font-family:Segoe UI;
+
+background:#eef5f9;
+
+}
+
+.card{
+
+border-radius:15px;
+
+}
+
+.card-header{
+
+border-radius:15px 15px 0 0;
+
+}
+
+.table{
+
+background:white;
+
+}
+
+.form-control{
+
+border-radius:25px;
+
+}
+
+.btn{
+
+border-radius:20px;
+
+transition:0.3s;
+
+}
+
+.btn:hover{
+
+transform:scale(1.05);
+
+}
+
+.badge{
+
+font-size:14px;
+
+padding:8px 12px;
+
+}
+.card{
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+h2{
+    font-weight:bold;
+}
